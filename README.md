@@ -67,6 +67,7 @@ Git · Docker · AWS (S3, SQS) · LocalStack · VS Code · Jupyter
 [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ingrid-souza-80771b334/)  
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:indi.lefay@gmail.com)  
 
+
 ---
 
 ## 💡 Fun Facts  
