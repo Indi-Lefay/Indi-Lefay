@@ -5,29 +5,50 @@
 🔬 Researcher in Computer Vision and Machine Learning  
 💻 Exploring Deep Learning, Computer Vision, and Large Language Models  
 📍 Based in Brazil  
-🎂 28 years old  
+🎂 29 years old  
 
 ---
 
-## 🔧 Technologies & Tools  
+## 🔧 Technologies & Tools
 
 **Programming Languages**  
-Python · JavaScript  
+Python · JavaScript · TypeScript · SQL
 
-**Web Technologies (Frontend)**  
-HTML · CSS  
+**Artificial Intelligence & Machine Learning**  
+PyTorch · TensorFlow · Scikit-learn · Hugging Face Transformers · YOLOv5 · LayoutLMv3
 
-**AI/ML & Data Science**  
-PyTorch · TensorFlow · OpenCV · Pandas · NumPy · Scikit-learn  
+**Computer Vision & Document AI**  
+OpenCV · Pillow · Tesseract OCR · Image Processing · Object Detection · Document Classification
 
-**Backend & Frameworks**  
-Flask  
+**Large Language Models & AI Agents**  
+LLMs · NLP · Embeddings · Llama.cpp · AI Agents · Prompt Engineering
+
+**Data Science & Scientific Computing**  
+NumPy · Pandas · SciPy · Matplotlib · PCA · t-SNE · UMAP
+
+**Geospatial Computing & 3D Reconstruction**  
+LiDAR · LAS/LAZ · Shapely · PyProj · Laspy · RANSAC · CityJSON · LoD1/LoD2
+
+**Frontend Development**  
+React · TypeScript · JavaScript · HTML5 · CSS3 · Responsive Design · Figma
+
+**Backend Development & APIs**  
+Flask · FastAPI · REST APIs · Boto3 · Asynchronous Processing
 
 **Databases**  
-SQLite  
+PostgreSQL · SQLite
 
-**Tools & Platforms**  
-Git · Docker · AWS (S3, SQS) · LocalStack · VS Code · Jupyter  
+**Cloud & DevOps**  
+Docker · Docker Compose · AWS (S3, SQS) · LocalStack · GitHub Actions · CI/CD
+
+**Quality Assurance & Agile Development**  
+Pytest · Software Testing · Functional Testing · End-to-End Validation · Jira · Scrum
+
+**Game Development**  
+Godot Engine · GDScript
+
+**Development Tools & Environments**  
+Git · GitHub · VS Code · Jupyter Notebook · Linux · Ubuntu · WSL2 · Overleaf · LaTeX
 
 ---
 
